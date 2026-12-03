@@ -1,0 +1,184 @@
+This is gnustep-make 2.9.4. Type 'gmake print-gnustep-make-help' for help.
+Running in gnustep-make version 2 strict mode.
+Making check in Source ...
+Making check in Additions ...
+gmake[2]: Nothing to be done for 'check'.
+Making check in subprojects of library libgnustep-base...
+gmake[2]: Nothing to be done for 'check'.
+gmake[2]: Nothing to be done for 'check'.
+Making check for library libgnustep-base...
+gmake[2]: Nothing to be done for 'internal-library-check'.
+Making check in Tools ...
+Making check in make_strings ...
+gmake[2]: Nothing to be done for 'check'.
+Making check in NSTimeZones ...
+gmake[1]: Nothing to be done for 'check'.
+Making check in Resources ...
+gmake[1]: Nothing to be done for 'check'.
+Making check in Tests ...
+(\
+GNUSTEP_LOCAL_ADDITIONAL_MAKEFILES="/home/roza/repos/libs-base/base.make";\
+ADDITIONAL_INCLUDE_DIRS="-I/home/roza/repos/libs-base/Headers -I/home/roza/repos/libs-base/Source/.";\
+ADDITIONAL_LIB_DIRS="-L/home/roza/repos/libs-base/Source/./obj";\
+if [ "linux-gnu" != "windows" -a "linux-gnu" != "mingw32" ]; then \
+	PATH="/home/roza/repos/libs-base/Tools/./obj:/home/roza/GNUstep/Tools:/opt/gnustep/bin:/home/roza/.bun/bin:/home/roza/.local/bin:/home/roza/repos/dotfiles/tools/devm:/home/roza/.cargo/bin:/home/roza/.local/bin:/home/roza/.cargo/bin:/home/roza/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin";\
+	ADDITIONAL_LDFLAGS="-Wl,-rpath,/home/roza/repos/libs-base/Source/./obj";\
+	LD_LIBRARY_PATH="/home/roza/repos/libs-base/Source/./obj:/home/roza/GNUstep/Library/Libraries:/opt/gnustep/lib";\
+	export PATH;\
+	export ADDITIONAL_LDFLAGS;\
+	export LD_LIBRARY_PATH;\
+fi; \
+export GNUSTEP_LOCAL_ADDITIONAL_MAKEFILES;\
+export ADDITIONAL_INCLUDE_DIRS;\
+export ADDITIONAL_LIB_DIRS;\
+if [ "no" = "yes" ]; then \
+  gnustep-tests --debug --timeout 300 'base/';\
+        else \
+  gnustep-tests --timeout 300 'base/';\
+        fi; \
+)
+--- Running tests in base/coding ---
+--- Running tests in base/Functions ---
+--- Running tests in base/GarbageCollection ---
+--- Running tests in base/GSFFIInvocation ---
+--- Running tests in base/GSIMap ---
+--- Running tests in base/GSMime ---
+--- Running tests in base/GSMinHeap ---
+--- Running tests in base/GSTLS ---
+--- Running tests in base/GSURITemplate ---
+--- Running tests in base/GSXML ---
+--- Running tests in base/headers ---
+--- Running tests in base/KVC ---
+--- Running tests in base/NSAffineTransform ---
+--- Running tests in base/NSArchiver ---
+--- Running tests in base/NSArray ---
+--- Running tests in base/NSAttributedString ---
+--- Running tests in base/NSAutoreleasePool ---
+
+base/NSAutoreleasePool/dispatch.m:
+Skipped set:       dispatch.m 91 ... No libdispatch
+--- Running tests in base/NSBlock ---
+--- Running tests in base/NSBundle ---
+--- Running tests in base/NSByteCountFormatter ---
+--- Running tests in base/NSCache ---
+--- Running tests in base/NSCalendar ---
+--- Running tests in base/NSCalendarDate ---
+--- Running tests in base/NSCharacterSet ---
+--- Running tests in base/NSConnection ---
+--- Running tests in base/NSCountedSet ---
+--- Running tests in base/NSData ---
+--- Running tests in base/NSDate ---
+--- Running tests in base/NSDateComponents ---
+--- Running tests in base/NSDateComponentsFormatter ---
+--- Running tests in base/NSDateFormatter ---
+--- Running tests in base/NSDateInterval ---
+--- Running tests in base/NSDateIntervalFormatter ---
+--- Running tests in base/NSDecimalNumber ---
+--- Running tests in base/NSDictionary ---
+--- Running tests in base/NSDistributedLock ---
+--- Running tests in base/NSDistributedNotificationCenter ---
+--- Running tests in base/NSEnergyFormatter ---
+--- Running tests in base/NSError ---
+--- Running tests in base/NSException ---
+--- Running tests in base/NSFastEnumeration ---
+--- Running tests in base/NSFileHandle ---
+--- Running tests in base/NSFileManager ---
+--- Running tests in base/NSHashTable ---
+--- Running tests in base/NSHost ---
+--- Running tests in base/NSHTTPCookie ---
+--- Running tests in base/NSIndexPath ---
+--- Running tests in base/NSIndexSet ---
+--- Running tests in base/NSInvocation ---
+--- Running tests in base/NSInvocationOperation ---
+--- Running tests in base/NSJSONSerialization ---
+--- Running tests in base/NSKeyedArchiver ---
+--- Running tests in base/NSKVOSupport ---
+--- Running tests in base/NSLengthFormatter ---
+--- Running tests in base/NSLinguisticTagger ---
+--- Running tests in base/NSLocale ---
+--- Running tests in base/NSLock ---
+--- Running tests in base/NSMapTable ---
+--- Running tests in base/NSMassFormatter ---
+--- Running tests in base/NSMeasurement ---
+--- Running tests in base/NSMeasurementFormatter ---
+--- Running tests in base/NSMessagePort ---
+--- Running tests in base/NSMethodSignature ---
+--- Running tests in base/NSMutableArray ---
+--- Running tests in base/NSMutableAttributedString ---
+--- Running tests in base/NSMutableCharacterSet ---
+--- Running tests in base/NSMutableData ---
+--- Running tests in base/NSMutableDictionary ---
+--- Running tests in base/NSMutableIndexSet ---
+--- Running tests in base/NSMutableSet ---
+--- Running tests in base/NSMutableString ---
+--- Running tests in base/NSNetService ---
+--- Running tests in base/NSNotification ---
+--- Running tests in base/NSNumber ---
+--- Running tests in base/NSNumberFormatter ---
+--- Running tests in base/NSObject ---
+--- Running tests in base/NSOperation ---
+--- Running tests in base/NSOrderedSet ---
+--- Running tests in base/NSPathUtilities ---
+--- Running tests in base/NSPersonNameComponentsFormatter ---
+--- Running tests in base/NSPointerArray ---
+--- Running tests in base/NSPointerFunctions ---
+--- Running tests in base/NSPredicate ---
+--- Running tests in base/NSProcessInfo ---
+--- Running tests in base/NSProgress ---
+--- Running tests in base/NSPropertyList ---
+--- Running tests in base/NSProxy ---
+--- Running tests in base/NSRegularExpression ---
+--- Running tests in base/NSRunLoop ---
+
+base/NSRunLoop/dispatch.m:
+Skipped set:       dispatch.m 121 ... No libdispatch, or no runloop integration hooks in libdispatch
+--- Running tests in base/NSScanner ---
+--- Running tests in base/NSSerializer ---
+--- Running tests in base/NSSet ---
+--- Running tests in base/NSSortDescriptor ---
+--- Running tests in base/NSStream ---
+--- Running tests in base/NSString ---
+--- Running tests in base/NSTask ---
+--- Running tests in base/NSThread ---
+--- Running tests in base/NSTimeZone ---
+--- Running tests in base/NSUbiquitousKeyValueStore ---
+--- Running tests in base/NSUndoManager ---
+--- Running tests in base/NSURL ---
+--- Running tests in base/NSURLConnection ---
+--- Running tests in base/NSURLHandle ---
+--- Running tests in base/NSURLProtocol ---
+--- Running tests in base/NSURLRequest ---
+--- Running tests in base/NSURLSession ---
+
+base/NSURLSession/portableDelegateTests.m:
+Failed test:     (2026-12-03 12:33:38.701 GMT+1)   portableDelegateTests.m:197 ... the task completes
+Failed test:     (2026-12-03 12:33:38.701 GMT+1)   portableDelegateTests.m:202 ... resumeWithRedirectRequest: follows the redirect and the body arrives
+
+base/NSURLSession/simpleTaskTests.m:
+Failed test:     (2026-12-03 12:34:39.809 GMT+1) simpleTaskTests.m:1096 ... All transfers were completed before a timeout occurred
+--- Running tests in base/NSUserActivity ---
+--- Running tests in base/NSUserDefaults ---
+--- Running tests in base/NSUUID ---
+--- Running tests in base/NSValue ---
+--- Running tests in base/NSValueTransformer ---
+--- Running tests in base/NSXMLDocument ---
+--- Running tests in base/NSXMLDTDNode ---
+--- Running tests in base/NSXMLElement ---
+--- Running tests in base/NSXMLNode ---
+--- Running tests in base/NSXMLParser ---
+--- Running tests in base/OSXCompatible ---
+--- Running tests in base/PropertyLists ---
+--- Running tests in base/Unicode ---
+
+  14674 Passed tests
+     36 Dashed hopes
+      3 Failed tests
+      2 Skipped sets
+
+
+One or more tests failed.  None of them should have.
+Please submit a patch to fix the problem or send a bug report to
+the package maintainer.
+Please see /home/roza/repos/libs-base/Tests/tests.log for more detail.
+gmake[1]: *** [GNUmakefile:63: check] Error 1
+make: *** [/opt/gnustep/share/GNUstep/Makefiles/Master/serial-subdirectories.make:53: internal-check] Error 2
